@@ -126,7 +126,13 @@ L = []
 for i in l:
     if i not in L:
         L.append(i)
-L
+print(L)
+# Using set type
+print({i for i in l}) # Returns as a set.
+# Or
+list({i for i in l}) # to get as a list.
 ```
 
-`[1, 3, 2, 4, 5]`
+[1, 3, 2, 4, 5]   
+{1, 3, 2, 4, 5}  
+[1, 3, 2, 4, 5]  

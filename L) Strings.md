@@ -204,7 +204,7 @@ for i in s[2:7]:
 | `str.format()`      | String formatting                           | `'Name: {}'.format('Ram')`  | `'Name: Ram'`     |
 #
 ### `sort` vs `sorted`:
-`sorted` is a temprary action whereas `sort` is permanent action. For example, 
+`sorted` is a temporary action whereas `sort` is permanent action. For example, 
 ```bash
 L = "126435"
 sorted(L)
@@ -244,7 +244,9 @@ for i in l:
     L.append(j)
     
 S = " ".join(L)
-S
+print(S)
+# Pythonic way
+print(' '.join(i.capitalize() for i in s.split()))
 ```
 `How Are You?`
 

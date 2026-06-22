@@ -125,9 +125,9 @@ print(max('A','B','c'))   #max will be determined by ASCII code
 `5 5 5 5 c`
 ## sum()
 ```bash
-print(sum([1,2,3]),end=' ') #-----> Valid
-print(sum((1,2,3)),end=' ') #-----> Valid
-print(sum({1,2,3}),end=' ') #-----> Valid
-#print(sum(1,2,3))  #-----> Not Valid
+print(sum([1,2,3]),end=' ') #-----> Valid, Passing List
+print(sum((1,2,3)),end=' ') #-----> Valid, Passing Set
+print(sum({1,2,3}),end=' ') #-----> Valid, Passing Dictionary
+#print(sum(1,2,3),end=' ')  #-----> Not Valid  Can't pass numbers directly 
 ```
 `6 6 6`

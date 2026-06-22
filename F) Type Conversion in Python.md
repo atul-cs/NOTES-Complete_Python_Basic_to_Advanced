@@ -16,7 +16,7 @@ print(type(x))
 x = str(x)
 print(type(x))
 ```
-`<class 'int'>`
+`<class 'int'>`  
 `<class 'str'>`
 
 #### But we cannot change the datatype of `Five` from `str` to `int`
@@ -30,7 +30,7 @@ print(type(x))
 x = int(x)
 print(type(x))
 ```
-`<class 'str'>`
+`<class 'str'>`  
 `ValueError: invalid literal for int() with base 10: 'Five'`
 
 ## Some More Useful Examples

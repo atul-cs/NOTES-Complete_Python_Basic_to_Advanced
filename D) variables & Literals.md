@@ -89,7 +89,17 @@ Represents no value, often used to `declare a variable` or as a placeholder.
 ```bash
 x = None
 ```
+##### **(Sometimes you get none as below)** `None`
+When using a function to store a value but we used print instead of return.
+```bash
+def add(a,b):
+    print(a+b) # Prints the addition of two.
 
+x = add(2,3)
+print(x) # None - since, function returns nothing (None).
+```
+5  
+None
 
 
 

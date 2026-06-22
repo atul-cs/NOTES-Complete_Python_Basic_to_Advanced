@@ -13,10 +13,11 @@ Comments are notes in your code to explain what it does. Python **ignores them**
 # This is a single-line comment
 x = 5  # Assign 5 to x
 ```
-### **Multi Line Comment:** 
-#### Python **does not have** true multi-line comments, but you can use multiple `#`
+### **Multi Line Comment:** Starts and end with '''.
 ```bash
-# This is a multi-line comment
-# written over
-# several lines.
+'''
+This is a multi-line comment
+written over
+several lines.
+'''
 ```

@@ -52,7 +52,7 @@ student = {"name": "Bob", "marks": {"math": 90, "eng": 85}}}
 <br>
 
 ### Accessing Dictionary
-**Dictionar can be accessed through keys:**
+**Dictionary can be accessed through keys:**
 ```bash
 my_dict['name']           #'Alice'
 my_dict['Alice']          #Error
